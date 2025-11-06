@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "name": "Sample One",
+      "brewery_type": "micro",
+      "city": "Orlando",
+      "state": "Florida",
+      "website_url": "https://one.example.com"
+    },
+    {
+      "name": "Sample Two",
+      "brewery_type": "regional",
+      "city": "Miami",
+      "state": "Florida",
+      "website_url": "https://two.example.com"
+    },
+    {
+      "name": "Sample Three",
+      "brewery_type": "micro",
+      "city": "Tampa",
+      "state": "Florida",
+      "website_url": "https://three.example.com"
+    }
+  ]
+}
